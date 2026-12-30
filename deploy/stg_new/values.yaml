@@ -1,5 +1,5 @@
 image:
-  tag: 'latest-arm-672975a7ff140bb5e89f4eb2f6b34dff0fdf93f8'
+  tag: 'latest-arm-0f71fcfb58619d34349c6f1ba4817d93487de1a2'
   runtime: distroless
   pullPolicy: IfNotPresent
 
@@ -29,4 +29,4 @@ ingress:
 
 migration:
   image:
-    tag: 'migration-latest-arm-672975a7ff140bb5e89f4eb2f6b34dff0fdf93f8'
+    tag: 'migration-latest-arm-0f71fcfb58619d34349c6f1ba4817d93487de1a2'
